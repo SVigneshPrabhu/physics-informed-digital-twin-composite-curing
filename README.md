@@ -90,6 +90,12 @@ The tests cover environment reset/step behaviour, the baseline action shape and 
 - The reported result has not yet been reproduced from a clean checkout with a published trained model, training log and fixed dependency versions.
 - No experimental curing validation is included in this repository.
 
+## Future work
+
+CFD coupling was considered as a future direction but has not been implemented for this project. Some reference values were informed by earlier CFD simulation work, but no separate CFD simulation was run for this repository. A TensorFlow implementation was also not built; the current PPO code uses Stable-Baselines3.
+
+Other useful next steps are enabling and evaluating the near-miss constraints, reporting minimum/spatial cure variation, publishing a trained model with its exact configuration, and validating the 1D model against higher-fidelity simulation or experimental data.
+
 ## Status
 
 Personal research project, 2025. Feedback and discussion welcome.
