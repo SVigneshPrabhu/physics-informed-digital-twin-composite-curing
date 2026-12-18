@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+logs_final/
+models_final/
+results_final/
+baseline_industry_standard.png
